@@ -1,4 +1,4 @@
-In the tax event that your taxes are difficult or complex, you might need a tax expert to prepare tax. Before finding the best [tax preparation services](https://www.crescenttaxfiling.com/), consider what’s important to you. Need to save time, money or both?  
+In the tax event that your taxes are difficult or complex, you might need a tax expert to prepare tax. Before finding the best [tax preparation services], consider what’s important to you. Need to save time, money or both?  
 For those hire the tax experts instead of doing yourself. Following tips to [find the right tax preparation services](https://en.wikipedia.org/wiki/Tax_preparation_in_the_United_States).
 •	Ask a lot of reasonable queries. Ex: What’s their specialized area? What’s their experience in the related field?
 •	Get the referral from friends.
