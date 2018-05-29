@@ -1,4 +1,4 @@
-Taxpayer who deals with IRS, IRS has right to finality. This rule is applicable to taxpayer who are going through an audit. Those taxpayer are issued audit has right to know when IRS has finish the audit. Taxpayer can get the help by [Tax Preparation Services](http://www.crescenttaxfiling.com/) for audit. 
+Taxpayer who deals with IRS, IRS has right to finality. This rule is applicable to taxpayer who are going through an audit. Those taxpayer are issued audit has right to know when IRS has finish the audit. Taxpayer can get the help by [Tax Preparation Services] for audit. 
 Ten basic things to know the taxpayer who are going through audit. 
 The Taxpayer who is processing the audit has to challenge the IRS position. 
 The IRS will audit for specific tax year or collect the tax debt.
