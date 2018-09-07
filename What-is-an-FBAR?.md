@@ -8,7 +8,7 @@ The FBAR can file by every US citizens, whether the person live in US or foreign
 
 The deadline for filing FBAR will April 15 every year. But if any taxpayer misses their FBAR files on current year and looking extension for FBAR filing. The FBAR filing is automatically extended to October 16 every year.
 
-## ### How to file FBAR?
+## How to file FBAR?
 
 If taxpayer wants to file FBAR Online, filed through electronically through FinCEN’s website BSA E-Filing System or taxpayer can contact tax consultant or tax preparation services for FBAR online filing. The taxpayers can file the FBAR jointly or separately. Most of the filer file their FBAR separately.
 
